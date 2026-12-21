@@ -68,3 +68,6 @@ build/
 .cache/
 .DS_Store
 Thumbs.db
+
+# Keep the redacted setup template; never commit real environment files.
+!/.env.example
