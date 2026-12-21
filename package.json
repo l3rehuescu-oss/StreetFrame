@@ -1,0 +1,17 @@
+{
+  "name": "streetframe",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --experimental-sqlite src/server.mjs",
+    "dev": "node --watch --experimental-sqlite src/server.mjs",
+    "test": "node --experimental-sqlite --test"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "sharp": "0.35.6"
+  }
+}

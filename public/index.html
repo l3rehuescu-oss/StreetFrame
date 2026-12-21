@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f3ef">
+  <meta name="description" content="A city moment, captured forever. Find your private STREETFRAME street portrait gallery.">
+  <title>STREETFRAME — keep the moment</title>
+  <link rel="stylesheet" href="/app.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="/" aria-label="STREETFRAME home">STREET<span>FRAME</span><i>®</i></a>
+    <nav aria-label="Main navigation">
+      <a href="#how" data-i18n="nav.how">How it works</a>
+      <a href="#photographers" data-i18n="nav.photographers">For photographers</a>
+    </nav>
+    <div class="header-actions">
+      <label class="language-select"><span class="sr-only">Language</span><select id="language-select" aria-label="Language"><option value="en">EN</option><option value="es">ES</option></select></label>
+      <button class="text-button" data-open-auth="login" data-i18n="nav.login">Photographer log in</button>
+      <button class="button button-dark button-small" data-open-auth="register"><span data-i18n="nav.join">Join STREETFRAME</span> <span>↗</span></button>
+    </div>
+    <label class="mobile-language"><span class="sr-only">Language</span><select id="language-select-mobile" aria-label="Language"><option value="en">EN</option><option value="es">ES</option></select></label>
+    <button class="menu-button" aria-label="Open menu" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="live-dot"></span> <span data-i18n="hero.eyebrow">STREET PORTRAITS, FOUND IN THE MOMENT</span></p>
+        <h1 data-i18n-html="hero.heading">The city moves.<br><em>You stay.</em></h1>
+        <p class="hero-lede" data-i18n="hero.lede">A fleeting look. A corner of the city. A photograph that brings you right back.</p>
+        <form class="code-form" id="code-form">
+          <label for="session-code" data-i18n="hero.codeLabel">Have a session code?</label>
+          <div class="code-entry">
+            <input id="session-code" name="code" autocomplete="off" placeholder="Enter your code" data-i18n-placeholder="hero.codePlaceholder" required aria-describedby="code-error">
+            <button type="submit" class="button button-dark"><span data-i18n="hero.codeButton">Find my photos</span> <span>↗</span></button>
+          </div>
+          <p class="form-message" id="code-error" role="status"></p>
+        </form>
+        <div class="hero-note"><span class="note-mark">↘</span><span data-i18n-html="hero.note">Photographed on the street.<br><strong>Yours to keep forever.</strong></span></div>
+      </div>
+      <div class="hero-art" aria-label="Editorial street photography-inspired artwork">
+        <div class="art-frame art-back"><div class="art-sun"></div><div class="art-building"></div><div class="art-shadow"></div><span>BARCELONA · 41°23′N</span></div>
+        <div class="art-frame art-front"><div class="art-figure"><b></b><i></i><span></span></div><div class="art-crosswalk"></div><span>THE EVERYDAY, EXCEPTIONAL</span></div>
+        <div class="art-index">NO. 001 <span>—</span> 2025</div>
+        <div class="art-stamp">FRAME<br>THE<br>UNEXPECTED</div>
+      </div>
+      <div class="hero-bottom"><span>INDEPENDENT PHOTOGRAPHERS</span><span>BARCELONA · MADRID · LISBON · BEYOND</span><span>EST. 2025</span></div>
+    </section>
+
+    <section class="manifesto" id="how">
+      <div class="section-index" data-i18n="manifesto.index">01 / THE IDEA</div>
+      <div class="manifesto-content">
+        <p class="eyebrow" data-i18n="manifesto.eyebrow">NOT A POSE. A PRESENCE.</p>
+        <h2 data-i18n-html="manifesto.heading">Some moments are<br>better <em>unplanned.</em></h2>
+        <p data-i18n="manifesto.copy">Our photographers find you in the rhythm of the city. Later, your private gallery is waiting — just for you.</p>
+        <div class="steps">
+          <article><span>01</span><h3 data-i18n="steps.meet">Meet on the street</h3><p data-i18n="steps.meetCopy">A local photographer catches a moment worth keeping.</p></article>
+          <article><span>02</span><h3 data-i18n="steps.code">Keep your code</h3><p data-i18n="steps.codeCopy">Get a private access code. Your gallery follows within 12 hours.</p></article>
+          <article><span>03</span><h3 data-i18n="steps.choose">Choose your frames</h3><p data-i18n="steps.chooseCopy">Preview, pick a package, and keep the original photographs.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="packages">
+      <div class="section-index" data-i18n="packages.index">02 / MADE TO KEEP</div>
+      <div class="packages-heading"><div><p class="eyebrow" data-i18n="packages.eyebrow">YOUR DAY, YOUR WAY</p><h2 data-i18n-html="packages.heading">Keep a little.<br><em>Keep it all.</em></h2></div><p data-i18n="packages.copy">Choose only the photographs that feel like you. Every original is delivered in full resolution.</p></div>
+      <div class="package-list">
+        <article><span data-i18n="packages.one">01 FRAME</span><strong>€5</strong><small data-i18n="packages.oneCopy">One favourite</small></article>
+        <article><span data-i18n="packages.three">03 FRAMES</span><strong>€10</strong><small data-i18n="packages.threeCopy">A few to remember</small></article>
+        <article><span data-i18n="packages.ten">10 FRAMES</span><strong>€30</strong><small data-i18n="packages.tenCopy">Your city story</small></article>
+        <article class="package-featured"><span data-i18n="packages.full">THE WHOLE SESSION</span><strong>€50</strong><small><span data-i18n="packages.fullCopy">Every frame, forever</span> <b data-i18n="packages.value">BEST VALUE</b></small></article>
+      </div>
+      <p class="package-footnote" data-i18n="packages.footnote">All previews carry a visible watermark. Your purchased originals arrive clean, in full resolution.</p>
+    </section>
+
+    <section class="photographer-cta" id="photographers">
+      <div class="cta-art" aria-hidden="true"><div class="cta-circle">SF</div><div class="cta-lines"></div><span>SEE THE STREET DIFFERENTLY</span></div>
+      <div class="cta-copy"><p class="eyebrow" data-i18n="cta.eyebrow">FOR THE ONES BEHIND THE LENS</p><h2 data-i18n-html="cta.heading">Your city.<br><em>Your point of view.</em></h2><p data-i18n="cta.copy">Join a growing community of independent street photographers. Build your practice, keep your creative freedom.</p><button class="button button-light" data-open-auth="register"><span data-i18n="cta.button">Apply to join</span> <span>↗</span></button><small data-i18n="cta.note">Every application is reviewed by our team.</small></div>
+    </section>
+
+    <section class="support-strip"><span data-i18n="support.question">Questions about your gallery?</span><a href="#contact"><span data-i18n="support.link">We’re here to help</span> <span>↗</span></a><span data-i18n="support.note">Private by design. Made for the real world.</span></section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="wordmark wordmark-light" href="/">STREET<span>FRAME</span><i>®</i></a>
+    <p data-i18n-html="footer.tagline">Keep the moment.<br>Keep moving.</p>
+    <div class="footer-links"><a href="#privacy">Privacy</a><a href="#terms">Terms</a><a href="#contact">Contact</a><button class="footer-admin" data-open-auth="admin">Admin</button></div>
+    <small>© STREETFRAME 2025 — A platform for independent photographers.</small>
+  </footer>
+
+  <dialog id="auth-dialog" class="dialog">
+    <button class="dialog-close" data-close-dialog aria-label="Close">×</button>
+    <div id="auth-panel"></div>
+  </dialog>
+
+  <dialog id="code-dialog" class="dialog dialog-wide">
+    <button class="dialog-close" data-close-dialog aria-label="Close">×</button>
+    <div id="gallery-panel"></div>
+  </dialog>
+
+  <dialog id="legal-dialog" class="dialog">
+    <button class="dialog-close" data-close-dialog aria-label="Close">×</button>
+    <div id="legal-panel"></div>
+  </dialog>
+
+  <section id="workspace" class="workspace" hidden></section>
+</body>
+</html>
